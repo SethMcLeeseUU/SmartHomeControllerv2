@@ -26,7 +26,7 @@ namespace SmartHomeController
 
         // Constructor
         
-        public SmartLight(int deviceID, string deviceName, double brightness, string colour) : base(deviceID, deviceName)
+        public SmartLight(int deviceID, string deviceName, bool deviceStatus, double brightness, string colour) : base(deviceID, deviceName, deviceStatus)
         {
             this.Brightness = brightness;
             this.Colour = colour;
